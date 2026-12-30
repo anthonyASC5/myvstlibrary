@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist>
+  <dict>
+    <key>CFBundleExecutable</key>
+    <string>808er FX</string>
+    <key>CFBundleIconFile</key>
+    <string></string>
+    <key>CFBundleIdentifier</key>
+    <string>com.MUSICBYALL.808erFX</string>
+    <key>CFBundleName</key>
+    <string>808er FX</string>
+    <key>CFBundleDisplayName</key>
+    <string>808er FX</string>
+    <key>CFBundlePackageType</key>
+    <string>BNDL</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.5.0</string>
+    <key>CFBundleVersion</key>
+    <string>1.5.0</string>
+    <key>NSHumanReadableCopyright</key>
+    <string></string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>AudioComponents</key>
+    <array>
+      <dict>
+        <key>name</key>
+        <string>BYALL: 808er FX</string>
+        <key>description</key>
+        <string>808er FX</string>
+        <key>factoryFunction</key>
+        <string>_808erFXAUFactory</string>
+        <key>manufacturer</key>
+        <string>ByA8</string>
+        <key>type</key>
+        <string>aufx</string>
+        <key>subtype</key>
+        <string>8ef1</string>
+        <key>version</key>
+        <integer>66816</integer>
+        <key>sandboxSafe</key>
+        <true/>
+      </dict>
+    </array>
+  </dict>
+</plist>

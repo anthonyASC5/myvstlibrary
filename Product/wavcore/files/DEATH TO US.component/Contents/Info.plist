@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist>
+  <dict>
+    <key>CFBundleExecutable</key>
+    <string>DEATH TO US</string>
+    <key>CFBundleIconFile</key>
+    <string></string>
+    <key>CFBundleIdentifier</key>
+    <string>com.MUSICBYALL.DeathToUs</string>
+    <key>CFBundleName</key>
+    <string>DEATH TO US</string>
+    <key>CFBundleDisplayName</key>
+    <string>DEATH TO US</string>
+    <key>CFBundlePackageType</key>
+    <string>BNDL</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1.0.0</string>
+    <key>NSHumanReadableCopyright</key>
+    <string></string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>AudioComponents</key>
+    <array>
+      <dict>
+        <key>name</key>
+        <string>BYALL: DEATH TO US</string>
+        <key>description</key>
+        <string>DEATH TO US</string>
+        <key>factoryFunction</key>
+        <string>DEATH_TO_USAUFactory</string>
+        <key>manufacturer</key>
+        <string>ByA8</string>
+        <key>type</key>
+        <string>aumu</string>
+        <key>subtype</key>
+        <string>Dtu1</string>
+        <key>version</key>
+        <integer>65536</integer>
+        <key>sandboxSafe</key>
+        <true/>
+      </dict>
+    </array>
+  </dict>
+</plist>
